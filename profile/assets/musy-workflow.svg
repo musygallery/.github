@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
+<title id="title">MUSY product workflow</title><desc id="desc">Save sources in Social, build something in Studio, and connect other tools.</desc>
+<rect width="960" height="344" rx="24" fill="#14121b"/>
+<text x="34" y="47" fill="#f9f5ff" font-size="21" font-weight="700" font-family="system-ui,sans-serif" letter-spacing="3">MUSY</text>
+<g stroke="#42384c" fill="#201b29"><rect x="34" y="75" width="280" height="214" rx="17"/><rect x="340" y="75" width="280" height="214" rx="17"/><rect x="646" y="75" width="280" height="214" rx="17"/></g>
+<g fill="#f9f5ff" font-size="23" font-weight="600" font-family="system-ui,sans-serif"><text x="54" y="113">Social</text><text x="360" y="113">Studio</text><text x="666" y="113">Connect</text></g>
+<g fill="#34283f"><rect x="54" y="136" width="240" height="61" rx="9"/><rect x="54" y="205" width="115" height="62" rx="9"/><rect x="180" y="205" width="114" height="62" rx="9"/><rect x="360" y="136" width="240" height="131" rx="9"/><rect x="666" y="136" width="240" height="36" rx="9"/><rect x="666" y="180" width="240" height="36" rx="9"/><rect x="666" y="224" width="240" height="36" rx="9"/></g>
+<g fill="#ddb6ff"><circle cx="81" cy="166" r="12"/><circle cx="84" cy="235" r="12"/><circle cx="210" cy="235" r="12"/><rect x="380" y="154" width="110" height="8" rx="4"/><circle cx="686" cy="154" r="7"/><circle cx="686" cy="198" r="7"/><circle cx="686" cy="242" r="7"/></g>
+<g stroke="#9d86ad" stroke-width="6" stroke-linecap="round"><path d="M105 163h120m-120 13h65m-1 0h0m-67 59h43m84 0h43m110-54h193m-193 13h162m-162 29h190m-190 13h117m208-82h128m-128 44h110m-110 44h135"/></g>
+<g fill="#c9b8d5" font-size="15" font-family="system-ui,sans-serif"><text x="34" y="320">01</text><text x="340" y="320">02</text><text x="646" y="320">03</text></g>
+</svg>
